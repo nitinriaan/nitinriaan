@@ -35,7 +35,6 @@ Building production enterprise AI, agentic architectures, and distributed system
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white)
 
-[LinkedIn](https://linkedin.com/in/nitinkumarriaan) · [GitHub](https://github.com/nitinriaan) · [Sponsor](https://paypal.me/nitinriaan)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/nitinkumarriaan)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/nitinriaan)
