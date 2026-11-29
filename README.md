@@ -1,38 +1,16 @@
-<div align="center">
-  <h1>Nitin</h1>
-  <p>
-    <strong>Forward Deployed Engineer</strong> | <strong>GenAI, Data & Cloud Systems</strong>
-  </p>
-  <p>
-    Shipping production enterprise AI, agentic architectures, and distributed systems natively on Google Cloud.
-  </p>
-  
-  <p>
-    <img src="https://img.shields.io/badge/Gemini_Enterprise-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Enterprise" />
-    <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  </p>
-</div>
+### Nitin Kumar
 
----
+**Forward Deployed Engineer** · GenAI, Data & Cloud Systems
 
-### 🛠️ Production Stack & Tooling
+Building production enterprise AI, agentic architectures, and distributed systems on Google Cloud.
 
-| Domain | Systems & Technologies |
-| :--- | :--- |
-| **Enterprise GenAI & Agents** | `Gemini Enterprise` `GECX` `Vertex AI` `Model Context Protocol (MCP)` `Agentic RAG` `LangChain` |
-| **Cloud & Distributed Infra (Primary)** | `Google Cloud (GCP)` `GKE (Kubernetes)` `Cloud Run` `Terraform (IaC)` `Docker` |
-| **Data Platform & Storage** | `BigQuery` `PostgreSQL` `Redis` `Vector DBs (Pinecone / ChromaDB)` `SQL` |
-| **Software Engineering & Core** | `Python` `FastAPI` `C++` `Microservices` `gRPC / REST` `CI/CD` |
+- **Building:** [`vizarc`](https://github.com/nitinriaan/vizarc) — agent skill turning codebases and prompts into interactive HTML explainers, story videos, and architecture diagrams (SVG, D2, C4, Mermaid).
+- **Focus:** Multi-agent orchestration (MCP, Agentic RAG), low-latency APIs, and production GCP infrastructure.
 
-<br/>
+#### Core Stack
+- **GenAI & Agents:** Gemini Enterprise · GECX · Vertex AI · MCP · Agentic RAG · LangChain
+- **Cloud & Infra:** Google Cloud (GKE, Cloud Run) · Terraform · Docker · CI/CD
+- **Data & Storage:** BigQuery · PostgreSQL · Redis · Pinecone · ChromaDB
+- **Languages & APIs:** Python · FastAPI · C++ · gRPC · REST
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=gcp,python,fastapi,docker,kubernetes,terraform,postgres,redis,cpp,git&theme=dark" alt="Tech Stack" />
-</div>
-
----
-
-<div align="center">
- <a href="https://linkedin.com/in/nitinkumarriaan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
- <a href="https://paypal.me/nitinriaan"><img src="https://img.shields.io/badge/Sponsor-00457C?style=flat-square&logo=paypal&logoColor=white" alt="Sponsor" /></a>
-</div>
+[LinkedIn](https://linkedin.com/in/nitinkumarriaan) · [GitHub](https://github.com/nitinriaan) · [Sponsor](https://paypal.me/nitinriaan)
