@@ -1,115 +1,42 @@
-<!-- ===================== HEADER ===================== -->
+### Nitin Kumar
 
-<div align="center">
+**Forward Deployed Engineer** · GenAI, Data & Cloud Systems
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Nitin%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Forward%20Deployed%20Engineer%20%7C%20GenAI%20%7C%20Cloud%20%7C%20Distributed%20Systems&descAlignY=60&descSize=16" width="100%" />
+Building production enterprise AI, agentic architectures, and distributed systems on Google Cloud.
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Production+Enterprise+AI;Designing+Agentic+Architectures;Engineering+Distributed+Cloud+Systems;Turning+Complex+Systems+Into+Simple+Experiences" alt="Typing SVG" />
-</a>
+#### Core Stack
 
-<p>
-<a href="https://linkedin.com/in/nitinkumarriaan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/nitinriaan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://paypal.me/nitinriaan"><img src="https://img.shields.io/badge/Sponsor-00457C?style=for-the-badge&logo=paypal&logoColor=white" /></a>
-</p>
+**🤖 GenAI & Agents**
 
-</div>
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
----
+**☁️ Cloud & Infra**
 
-## 👨‍💻 About Me
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/GKE-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-I'm **Nitin Kumar**, a Forward Deployed Engineer working at the intersection of Generative AI, data engineering, and cloud infrastructure.
+**🗄️ Data & Storage**
 
-- 🤖 Building production-grade enterprise AI and agentic systems.
-- 🧠 Exploring multi-agent orchestration, MCP, and Agentic RAG.
-- ☁️ Engineering scalable infrastructure on Google Cloud.
-- ⚡ Designing low-latency APIs and distributed systems.
-- 🔧 Turning complex codebases and ideas into understandable experiences.
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
 
----
+**💻 Languages & APIs**
 
-## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white)
 
-### 🤖 GenAI & Agentic Systems
+[LinkedIn](https://linkedin.com/in/nitinkumarriaan) · [GitHub](https://github.com/nitinriaan) · [Sponsor](https://paypal.me/nitinriaan)
 
-<p>
-<img src="https://img.shields.io/badge/Gemini_Enterprise-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/GECX-4285F4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic_RAG-6B46C1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
-
-### ☁️ Cloud & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=gcp,kubernetes,docker,terraform" />
-</p>
-
-
-### 💻 Languages, Frameworks & APIs
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,fastapi" />
-</p>
-
----
-
-## 🚀 Featured Project
-
-### [Vizarc](https://github.com/nitinriaan/vizarc)
-
-An agent skill that transforms codebases and prompts into interactive HTML explainers, story videos, and architecture diagrams.
-
-**Capabilities:**
-- Interactive HTML explainers
-- Story-based video generation
-- Architecture diagrams
-- SVG, D2, C4 and Mermaid visualizations
-
-<a href="https://github.com/nitinriaan/vizarc">
-<img src="https://img.shields.io/badge/Explore_Vizarc-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nitinriaan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinriaan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=nitinriaan&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/nitinkumarriaan">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/nitinriaan">
-<img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://paypal.me/nitinriaan">
-<img src="https://img.shields.io/badge/Sponsor-My_Work-00457C?style=for-the-badge&logo=paypal&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Building intelligent systems. Engineering meaningful impact.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer" width="100%" />
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/nitinkumarriaan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/nitinriaan)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Support-blue?style=flat&logo=paypal)](https://paypal.me/nitinriaan)
